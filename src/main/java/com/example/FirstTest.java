@@ -12,7 +12,7 @@ public class FirstTest {
         System.setProperty("webdriver.chrome.driver", "C:\\Users\\smrut\\Downloads\\chromedriver-win64 (1)\\chromedriver-win64\\chromedriver.exe");
         ChromeDriver driver = new ChromeDriver();
 
-
+        //open browser and get title
         driver.get("https://rahulshettyacademy.com/locatorspractice/");
         System.out.println("Title: " + driver.getTitle());
         Thread.sleep(5000);
